@@ -11,24 +11,51 @@
 // field `ORIGIN`, of type `Point`, and assign to it a new `Point` instance
 // with x = 0 and y = 0.
 
+class Point {
+    private final double x;
+    private final double y;
+
+
+    public Point (double x, double y){
+        this.x = x;
+        this.y = y;
+    }
+
+    //public static final Point ORIGIN = new Point(0,0);
+
+    public double getX(){
+        return this.x;
+    }
+
+    public double getY(){
+        return this.y;
+    }
+
+}
 
 void main() {
     // Create two `Point` objects: one representing the point (2, 5) and stored
     // in the variable `pointOne`, and the other representing the point (3, 0)
     // and stored in the variable `pointTwo`.
-
+    Point pointOne = new Point(2, 5);
+    Point pointTwo = new Point(3, 0);
 
     // On two separate lines, print the x-coordinate of pointOne,
     // and the y-coordinate of pointTwo, using the `Point` class's getter functions.
-
+    System.out.println(pointOne.getX());
+    System.out.println(pointTwo.getX());
     // Using the same getter functions and conditional statements,
     // print "Point one is farther right!" if `pointOne`'s x-coordinate is larger,
     // and "Point two is farther right!" if `pointTwo`'s x-coordinate is larger.
     // After the code runs, change `pointOne`'s x-coordinate to -4, and
     // `pointTwo`'s x-coordinate to -5; the code should now print
     // "Point one is farther right!"
-
-
+    if (pointOne.getX() > pointTwo.getX()){
+        System.out.println("Point one is further right!");
+    }
+    else{
+        System.out.println("Point two is further left!");
+    }
     // Using the same getter functions, use conditional statements
     // to handle the following six cases:
     // 1. Print "p1 x-axis" if `pointOne`'s y-coordinate is 0.
@@ -39,8 +66,24 @@ void main() {
     // 6. Print "p2 origin" if `pointTwo` is at the origin.
     // After the code runs, change `pointOne` to (0, 0) and `pointTwo` to (0, 3).
     // You should now see "p1 x-axis", "p1 y-axis", "p1 origin", and "p2 y-axis".
-
-
+    if (pointOne.getX() == 0){
+        System.out.println("p1 y-axis");
+    }
+    else if (pointOne.getY() == 0){
+        System.out.println("p1 x-axis");
+    }
+    else{
+        System.out.println("p1 origin"); //this part is stupid ngl
+    }
+     if (pointTwo.getX() == 0){
+        System.out.println("p2 y-axis");
+    }
+    else if (pointTwo.getY() == 0){
+        System.out.println("p2 x-axis");
+    }
+    else{
+        System.out.println("p2 origin");
+    }
     // Lastly, print "p1 equals p2!" if `pointOne` and `pointTwo`'s x- and y-
     // coordinates are equal, and "p1 does not equal p2" otherwise. After
     // the code runs, change both `pointOne` and `pointTwo` to (5, 8);
