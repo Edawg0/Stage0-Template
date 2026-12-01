@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "InterfacesAndLists",
+            "request": "launch",
+            "mainClass": "InterfacesAndLists",
+            "projectName": "stage0-templates-Stage0-Template"
+        },
+        {
+            "type": "java",
             "name": "Classes",
             "request": "launch",
             "mainClass": "Classes",
